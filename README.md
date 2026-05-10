@@ -12,7 +12,7 @@ I'm passionate about building scalable solutions in **software architecture, aut
 📌 **Portfolio:** [LinkedIn](https://www.linkedin.com/in/anas-sajid1/)  
 
 ---  
-![GitHub Streak](https://streak-stats.demolab.com?user=SajidAnas&theme=shades-of-purple&border_radius=4.7)
+![GitHub Streak](https://streak-stats.demolab.com?user=SajidAnas&theme=tokyonight&border_radius=4.7)
 <!--
 **SajidAnas/SajidAnas** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
