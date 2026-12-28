@@ -2,7 +2,7 @@
 
 I'm a software engineering intern at **Clio** and a computer science student at **Toronto Metropolitan University**.
 
-I'm especially interested in **distributed systems** and **search engines**. At Clio, I work on an event-driven bus that unifies data across applications. In my own projects, I've been exploring how to recover work after a crash and how to keep search fast while an index changes.
+I'm interested in **backend engineering** and **distributed systems**. At Clio, I work on an event-driven bus that unifies data across applications.
 
 ### Selected projects
 
