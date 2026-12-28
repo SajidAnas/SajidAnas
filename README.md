@@ -9,7 +9,7 @@ I'm passionate about building scalable solutions in **software architecture, aut
 ## 🔹 About Me  
 🎓 **Education:** BASc (Hons) in Computer Science @ **Toronto Metropolitan University**  
 🚀 **Interests:** Software Development | AI & ML | Systems Architecture  
-📌 **Portfolio:** [LinkedIn](https://www.linkedin.com/in/anas-sajid1/)  
+📌 **Portfolio:** [anassajid.com](https://anassajid.com)  
 
 ---  
 ![GitHub Streak](https://streak-stats.demolab.com?user=SajidAnas&theme=radical&border_radius=4.7)
