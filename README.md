@@ -1,29 +1,20 @@
-## Hi 👋, I'm Anas Sajid
+## Hi, I'm Anas Sajid
 
-I'm passionate about building scalable solutions in **software architecture, autonomous systems, and AI-driven applications**.
+I'm a software engineering intern at **Clio** and a computer science student at **Toronto Metropolitan University**.
 
-💡 **Always exploring new technologies and open to collaboration!**  
+I'm especially interested in **distributed systems** and **search engines**. At Clio, I work on background jobs and tracing events across services. In my own projects, I've been exploring how to recover work after a crash and how to keep search fast while an index changes.
 
-📧 **Let's connect:** [s1sajid@torontomu.ca](mailto:s1sajid@torontomu.ca)  
+### Selected projects
 
-## 🔹 About Me  
-🎓 **Education:** BASc (Hons) in Computer Science @ **Toronto Metropolitan University**  
-🚀 **Interests:** Software Development | AI & ML | Systems Architecture  
-📌 **Portfolio:** [anassajid.com](https://anassajid.com)  
+- [ChronoForge](https://github.com/SajidAnas/ChronoForge) — A distributed job queue in Java and PostgreSQL that recovers interrupted jobs.
+- [SmartSift](https://smartsift.tech) — A full-text search engine in Go that handles fuzzy queries while indexing new documents.
+- [Traffic sign detection](https://github.com/SajidAnas/CPS843-Final-Project-Traffic-Sign-Detection) — A computer vision project using YOLOv8 to identify road signs.
 
----  
+[anassajid.com](https://anassajid.com) · [LinkedIn](https://www.linkedin.com/in/anas-sajid1/) · [Email](mailto:s1sajid@torontomu.ca)
+
+<details>
+<summary>GitHub streak</summary>
+
 ![GitHub Streak](https://streak-stats.demolab.com?user=SajidAnas&theme=radical&border_radius=4.7)
-<!--
-**SajidAnas/SajidAnas** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+</details>
